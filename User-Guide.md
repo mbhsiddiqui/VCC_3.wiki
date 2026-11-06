@@ -6,7 +6,7 @@ NexusHome Technologies is intended to provide a single dashboard for managing ev
 
 ## Dashboard
 
-The dashboard would display connected devices and provide a straightforward way to locate their controls. [Home](https://github.com/mbhsiddiqui/VCC_3/wiki/Home)owners could organize devices by room or purpose, helping keep common actions within easy reach.
+The dashboard would display connected devices and provide a straightforward way to locate their controls. Homeowners could organize devices by room or purpose, helping keep common actions within easy reach.
 
 ## Lighting
 
